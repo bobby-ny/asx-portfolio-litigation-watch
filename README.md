@@ -1,4 +1,4 @@
-# asx-portfolio-litigation-watch
+# asx-portfolio-litigation-research
 As a part of equity research for my portfolio, a research was conducted on litigation of asx companies and their associated entities. The full result in this project is released in the following table. Source: legal databases.
 
 | Code | Company | Sep 2026 | Oct 2026 | Nov 2026 |
