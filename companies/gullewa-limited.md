@@ -1,0 +1,52 @@
+# GULLEWA LIMITED (ASX: GUL)
+
+Source: multiple databases for history; litigationwatch.win for monitoring
+
+## 14 December 2023 – GULLEWA LIMITED A.C.N. 007 547 480 v MS LOUISA SIJABAT AS TRUSTEE OF THE BANKRUPT ESTATE OF BENJAMIN AMLAZAK
+
+- Court: Federal Court of Australia
+- Case number: NSD723/2023
+- Matter: Bankruptcy
+
+## 17 November 2023 – GULLEWA LIMITED A.C.N. 007 547 480 v MS LOUISA SIJABAT AS TRUSTEE OF THE BANKRUPT ESTATE OF BENJAMIN AMLAZAK
+
+- Court: Federal Court of Australia
+- Case number: NSD723/2023
+- Matter: Bankruptcy
+
+## 7 November 2023 – GULLEWA LIMITED A.C.N. 007 547 480 v MS LOUISA SIJABAT AS TRUSTEE OF THE BANKRUPT ESTATE OF BENJAMIN AMLAZAK
+
+- Court: Federal Court of Australia
+- Case number: NSD723/2023
+- Matter: Bankruptcy
+
+## 13 September 2023 – GULLEWA LIMITED A.C.N. 007 547 480 v MS LOUISA SIJABAT AS TRUSTEE OF THE BANKRUPT ESTATE OF BENJAMIN AMLAZAK
+
+- Court: Federal Court of Australia
+- Case number: NSD723/2023
+- Matter: Bankruptcy
+
+## 11 September 2023 – GULLEWA LIMITED A.C.N. 007 547 480 v MS LOUISA SIJABAT AS TRUSTEE OF THE BANKRUPT ESTATE OF BENJAMIN AMLAZAK
+
+- Court: Federal Court of Australia
+- Case number: NSD723/2023
+- Matter: Bankruptcy
+
+## 22 August 2023 – GULLEWA LIMITED A.C.N. 007 547 480 v MS LOUISA SIJABAT AS TRUSTEE OF THE BANKRUPT ESTATE OF BENJAMIN AMLAZAK
+
+- Court: Federal Court of Australia
+- Case number: NSD723/2023
+- Matter: Bankruptcy
+
+## 21 August 2023 – GULLEWA LIMITED A.C.N. 007 547 480 v MS LOUISA SIJABAT AS TRUSTEE OF THE BANKRUPT ESTATE OF BENJAMIN AMLAZAK
+
+- Court: Federal Court of Australia
+- Case number: NSD723/2023
+- Matter: Bankruptcy
+
+## 17 July 2023 – GULLEWA LIMITED A.C.N. 007 547 480 v MS LOUISA SIJABAT AS TRUSTEE OF THE BANKRUPT ESTATE OF BENJAMIN AMLAZAK
+
+- Court: Federal Court of Australia
+- Case number: NSD723/2023
+- Parties: GULLEWA LIMITED A.C.N. 007 547 480; MS LOUISA SIJABAT AS TRUSTEE OF THE BANKRUPT ESTATE OF BENJAMIN AMLAZAK
+- Matter: Bankruptcy

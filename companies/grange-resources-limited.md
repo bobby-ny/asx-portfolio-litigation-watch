@@ -1,0 +1,19 @@
+# GRANGE RESOURCES LIMITED (ASX: GRR)
+
+Source: multiple databases for history; litigationwatch.win for monitoring
+
+## 23 September 2026 – KANOWNA MINES PTY LIMITED v GRANGE RESOURCES LIMITED & Anor
+
+- Case number: PER CIV 1574 2025
+
+## 24 August 2026 – KANOWNA MINES PTY LIMITED v GRANGE RESOURCES LIMITED & Anor
+
+- Case number: PER CIV 1574 2025
+
+## 12 August 2026 – KANOWNA MINES PTY LIMITED v GRANGE RESOURCES LIMITED & Anor
+
+- Case number: PER CIV 1574 2025
+
+## 5 August 2026 – KANOWNA MINES PTY LIMITED v GRANGE RESOURCES LIMITED & Anor
+
+- Case number: PER CIV 1574 2025

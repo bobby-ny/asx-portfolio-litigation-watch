@@ -1,0 +1,296 @@
+# SEAFARMS GROUP LIMITED (ASX: SFG)
+
+Source: multiple databases for history; litigationwatch.win for monitoring
+
+## 28 October 2026 – THE ELSIE CAMERON FOUNDATION PTY LTD ACN 601 660 655 & ORS v SEAFARMS GROUP LIMITED ACN 009 317 846 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD432/2026
+- Matter: Corporations
+
+## 21 October 2026 – THE ELSIE CAMERON FOUNDATION PTY LTD ACN 601 660 655 & ORS v SEAFARMS GROUP LIMITED ACN 009 317 846 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD432/2026
+- Matter: Corporations
+
+## 21 October 2026 – SEAFARMS GROUP LIMITED ACN 009 317 846 v MICHAEL PETER MCMAHON & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD1824/2026
+- Matter: Miscellaneous
+
+## 14 October 2026 – THE ELSIE CAMERON FOUNDATION PTY LTD ACN 601 660 655 & ORS v SEAFARMS GROUP LIMITED ACN 009 317 846 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD432/2026
+- Matter: Corporations
+
+## 13 October 2026 – THE ELSIE CAMERON FOUNDATION PTY LTD ACN 601 660 655 & ORS v SEAFARMS GROUP LIMITED ACN 009 317 846 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD432/2026
+- Matter: Corporations
+
+## 13 October 2026 – SEAFARMS GROUP LIMITED ACN 009 317 846 v MICHAEL PETER MCMAHON & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD1824/2026
+- Matter: Miscellaneous
+
+## 1 October 2026 – SEAFARMS GROUP LIMITED ACN 009 317 846 v MICHAEL PETER MCMAHON & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD1824/2026
+- Parties: SEAFARMS GROUP LIMITED ACN 009 317 846; MICHAEL PETER MCMAHON & ANOR
+- Matter: Miscellaneous
+
+## 30 September 2026 – THE ELSIE CAMERON FOUNDATION PTY LTD ACN 601 660 655 & ORS v SEAFARMS GROUP LIMITED ACN 009 317 846 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD432/2026
+- Matter: Corporations
+
+## 23 September 2026 – THE ELSIE CAMERON FOUNDATION PTY LTD ACN 601 660 655 & ORS v SEAFARMS GROUP LIMITED ACN 009 317 846 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD432/2026
+- Matter: Corporations
+
+## 22 September 2026 – CANSTRUCT PTY LTD ACN 008 869 467 v PROJECT SEA DRAGON PTY LTD (IN LIQUIDATION) ACN 604 936 192 & ORS
+
+- Court: Federal Court of Australia
+- Case number: QUD124/2023
+- Matter: Bill of Costs
+
+## 17 September 2026 – THE ELSIE CAMERON FOUNDATION PTY LTD ACN 601 660 655 & ORS v SEAFARMS GROUP LIMITED ACN 009 317 846 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD432/2026
+- Matter: Corporations
+
+## 16 September 2026 – THE ELSIE CAMERON FOUNDATION PTY LTD ACN 601 660 655 & ORS v SEAFARMS GROUP LIMITED ACN 009 317 846 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD432/2026
+- Matter: Corporations
+
+## 8 September 2026 – CANSTRUCT PTY LTD ACN 008 869 467 v PROJECT SEA DRAGON PTY LTD (IN LIQUIDATION) ACN 604 936 192 & ORS
+
+- Court: Federal Court of Australia
+- Case number: QUD124/2023
+- Matter: Bill of Costs
+
+## 1 September 2026 – THE ELSIE CAMERON FOUNDATION PTY LTD ACN 601 660 655 & ORS v SEAFARMS GROUP LIMITED ACN 009 317 846 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD432/2026
+- Matter: Corporations
+
+## 12 August 2026 – THE ELSIE CAMERON FOUNDATION PTY LTD ACN 601 660 655 & ORS v SEAFARMS GROUP LIMITED ACN 009 317 846 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD432/2026
+- Matter: Corporations
+
+## 29 July 2026 – THE ELSIE CAMERON FOUNDATION PTY LTD ACN 601 660 655 & ORS v SEAFARMS GROUP LIMITED ACN 009 317 846 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD432/2026
+- Matter: Corporations
+
+## 2 July 2026 – THE ELSIE CAMERON FOUNDATION PTY LTD ACN 601 660 655 & ORS v SEAFARMS GROUP LIMITED ACN 009 317 846 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD432/2026
+- Matter: Corporations
+
+## 30 June 2026 – THE ELSIE CAMERON FOUNDATION PTY LTD ACN 601 660 655 & ORS v SEAFARMS GROUP LIMITED ACN 009 317 846 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD432/2026
+- Matter: Corporations
+
+## 25 June 2026 – THE ELSIE CAMERON FOUNDATION PTY LTD ACN 601 660 655 & ORS v SEAFARMS GROUP LIMITED ACN 009 317 846 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD432/2026
+- Matter: Corporations
+
+## 27 May 2026 – THE ELSIE CAMERON FOUNDATION PTY LTD ACN 601 660 655 & ORS v SEAFARMS GROUP LIMITED ACN 009 317 846 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD432/2026
+- Matter: Corporations
+
+## 26 May 2026 – THE ELSIE CAMERON FOUNDATION PTY LTD ACN 601 660 655 & ORS v SEAFARMS GROUP LIMITED ACN 009 317 846 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD432/2026
+- Matter: Corporations
+
+## 29 April 2026 – THE ELSIE CAMERON FOUNDATION PTY LTD ACN 601 660 655 & ORS v SEAFARMS GROUP LIMITED ACN 009 317 846 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD432/2026
+- Matter: Corporations
+
+## 9 April 2026 – THE ELSIE CAMERON FOUNDATION PTY LTD ACN 601 660 655 & ORS v SEAFARMS GROUP LIMITED ACN 009 317 846 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD432/2026
+- Matter: Corporations
+
+## 19 March 2026 – THE ELSIE CAMERON FOUNDATION PTY LTD ACN 601 660 655 & ORS v SEAFARMS GROUP LIMITED ACN 009 317 846 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD432/2026
+- Parties: THE ELSIE CAMERON FOUNDATION PTY LTD ACN 601 660 655 & ORS; SEAFARMS GROUP LIMITED ACN 009 317 846 & ORS
+- Matter: Corporations
+
+## 10 January 2025 – PROJECT SEA DRAGON PTY LTD (SUBJECT TO DEED OF COMPANY ARRANGEMENT) ACN 604 936 192 & ANOR v CANSTRUCT PTY LTD ACN 008 869 467
+
+- Court: Federal Court of Australia
+- Case number: QUD151/2024
+- Matter: Appeals and Related
+
+## 10 January 2025 – CANSTRUCT PTY LTD ACN 008 869 467 v PROJECT SEA DRAGON PTY LTD (IN LIQUIDATION) ACN 604 936 192 & ORS
+
+- Court: Federal Court of Australia
+- Case number: QUD124/2023
+- Matter: Corporations
+
+## 9 December 2024 – CANSTRUCT PTY LTD ACN 008 869 467 v PROJECT SEA DRAGON PTY LTD (IN LIQUIDATION) ACN 604 936 192 & ORS
+
+- Court: Federal Court of Australia
+- Case number: QUD124/2023
+- Matter: Corporations
+
+## 1 November 2024 – PROJECT SEA DRAGON PTY LTD (SUBJECT TO DEED OF COMPANY ARRANGEMENT) ACN 604 936 192 & ANOR v CANSTRUCT PTY LTD ACN 008 869 467
+
+- Court: Federal Court of Australia
+- Case number: QUD151/2024
+- Matter: Appeals and Related
+
+## 13 August 2024 – PROJECT SEA DRAGON PTY LTD (SUBJECT TO DEED OF COMPANY ARRANGEMENT) ACN 604 936 192 & ANOR v CANSTRUCT PTY LTD ACN 008 869 467
+
+- Court: Federal Court of Australia
+- Case number: QUD151/2024
+- Matter: Appeals and Related
+
+## 12 August 2024 – PROJECT SEA DRAGON PTY LTD (SUBJECT TO DEED OF COMPANY ARRANGEMENT) ACN 604 936 192 & ANOR v CANSTRUCT PTY LTD ACN 008 869 467
+
+- Court: Federal Court of Australia
+- Case number: QUD151/2024
+- Matter: Appeals and Related
+
+## 26 July 2024 – PROJECT SEA DRAGON PTY LTD (SUBJECT TO DEED OF COMPANY ARRANGEMENT) ACN 604 936 192 & ANOR v CANSTRUCT PTY LTD ACN 008 869 467
+
+- Court: Federal Court of Australia
+- Case number: QUD151/2024
+- Matter: Appeals and Related
+
+## 17 May 2024 – PROJECT SEA DRAGON PTY LTD (SUBJECT TO DEED OF COMPANY ARRANGEMENT) ACN 604 936 192 & ANOR v CANSTRUCT PTY LTD ACN 008 869 467
+
+- Court: Federal Court of Australia
+- Case number: QUD151/2024
+- Matter: Appeals and Related
+
+## 9 May 2024 – CANSTRUCT PTY LTD ACN 008 869 467 v PROJECT SEA DRAGON PTY LTD (IN LIQUIDATION) ACN 604 936 192 & ORS
+
+- Court: Federal Court of Australia
+- Case number: QUD124/2023
+- Matter: Corporations
+
+## 18 April 2024 – CANSTRUCT PTY LTD ACN 008 869 467 v PROJECT SEA DRAGON PTY LTD (IN LIQUIDATION) ACN 604 936 192 & ORS
+
+- Court: Federal Court of Australia
+- Case number: QUD124/2023
+- Matter: Corporations
+
+## 19 March 2024 – CANSTRUCT PTY LTD ACN 008 869 467 v PROJECT SEA DRAGON PTY LTD (IN LIQUIDATION) ACN 604 936 192 & ORS
+
+- Court: Federal Court of Australia
+- Case number: QUD124/2023
+- Matter: Corporations
+
+## 14 March 2024 – PROJECT SEA DRAGON PTY LTD (SUBJECT TO DEED OF COMPANY ARRANGEMENT) ACN 604 936 192 & ANOR v CANSTRUCT PTY LTD ACN 008 869 467
+
+- Court: Federal Court of Australia
+- Case number: QUD151/2024
+- Parties: PROJECT SEA DRAGON PTY LTD (SUBJECT TO DEED OF COMPANY ARRANGEMENT) ACN 604 936 192 & ANOR; CANSTRUCT PTY LTD ACN 008 869 467
+- Matter: Appeals And Related
+
+## 22 February 2024 – CANSTRUCT PTY LTD ACN 008 869 467 v PROJECT SEA DRAGON PTY LTD (IN LIQUIDATION) ACN 604 936 192 & ORS
+
+- Court: Federal Court of Australia
+- Case number: QUD124/2023
+- Matter: Corporations
+
+## 26 September 2023 – SHAUN CHRISTOPHER MCKINNON AND ANDREW PETER FIELDING AS THE JOINT AND SEVERAL ADMINISTRATORS OF PROJECT SEA DRAGON PTY LTD ACN 604 936 192 (ADMINISTRATORS APPOINTED) & ANOR v SEAFARMS GROUP LIMITED ACN 009 317 846
+
+- Court: Federal Court of Australia
+- Case number: QUD65/2023
+- Matter: Corporations
+
+## 15 August 2023 – CANSTRUCT PTY LTD ACN 008 869 467 v PROJECT SEA DRAGON PTY LTD (IN LIQUIDATION) ACN 604 936 192 & ORS
+
+- Court: Federal Court of Australia
+- Case number: QUD124/2023
+- Matter: Corporations
+
+## 14 August 2023 – CANSTRUCT PTY LTD ACN 008 869 467 v PROJECT SEA DRAGON PTY LTD (IN LIQUIDATION) ACN 604 936 192 & ORS
+
+- Court: Federal Court of Australia
+- Case number: QUD124/2023
+- Matter: Corporations
+
+## 4 August 2023 – CANSTRUCT PTY LTD ACN 008 869 467 v PROJECT SEA DRAGON PTY LTD (IN LIQUIDATION) ACN 604 936 192 & ORS
+
+- Court: Federal Court of Australia
+- Case number: QUD124/2023
+- Matter: Corporations
+
+## 1 August 2023 – CANSTRUCT PTY LTD ACN 008 869 467 v PROJECT SEA DRAGON PTY LTD (IN LIQUIDATION) ACN 604 936 192 & ORS
+
+- Court: Federal Court of Australia
+- Case number: QUD124/2023
+- Matter: Corporations
+
+## 7 June 2023 – CANSTRUCT PTY LTD ACN 008 869 467 v PROJECT SEA DRAGON PTY LTD (IN LIQUIDATION) ACN 604 936 192 & ORS
+
+- Court: Federal Court of Australia
+- Case number: QUD124/2023
+- Matter: Corporations
+
+## 5 June 2023 – CANSTRUCT PTY LTD ACN 008 869 467 v PROJECT SEA DRAGON PTY LTD (IN LIQUIDATION) ACN 604 936 192 & ORS
+
+- Court: Federal Court of Australia
+- Case number: QUD124/2023
+- Matter: Corporations
+
+## 3 May 2023 – CANSTRUCT PTY LTD ACN 008 869 467 v PROJECT SEA DRAGON PTY LTD (IN LIQUIDATION) ACN 604 936 192 & ORS
+
+- Court: Federal Court of Australia
+- Case number: QUD124/2023
+- Matter: Corporations
+
+## 14 April 2023 – CANSTRUCT PTY LTD ACN 008 869 467 v PROJECT SEA DRAGON PTY LTD (IN LIQUIDATION) ACN 604 936 192 & ORS
+
+- Court: Federal Court of Australia
+- Case number: QUD124/2023
+- Matter: Corporations
+
+## 4 April 2023 – CANSTRUCT PTY LTD ACN 008 869 467 v PROJECT SEA DRAGON PTY LTD (IN LIQUIDATION) ACN 604 936 192 & ORS
+
+- Court: Federal Court of Australia
+- Case number: QUD124/2023
+- Parties: CANSTRUCT PTY LTD ACN 008 869 467; PROJECT SEA DRAGON PTY LTD (IN LIQUIDATION) ACN 604 936 192 & ORS
+- Matter: Corporations
+
+## 23 February 2023 – SHAUN CHRISTOPHER MCKINNON AND ANDREW PETER FIELDING AS THE JOINT AND SEVERAL ADMINISTRATORS OF PROJECT SEA DRAGON PTY LTD ACN 604 936 192 (ADMINISTRATORS APPOINTED) & ANOR v SEAFARMS GROUP LIMITED ACN 009 317 846
+
+- Court: Federal Court of Australia
+- Case number: QUD65/2023
+- Parties: SHAUN CHRISTOPHER MCKINNON AND ANDREW PETER FIELDING AS THE JOINT AND SEVERAL ADMINISTRATORS OF PROJECT SEA DRAGON PTY LTD ACN 604 936 192 (ADMINISTRATORS APPOINTED) & ANOR; SEAFARMS GROUP LIMITED ACN 009 317 846
+- Matter: Corporations

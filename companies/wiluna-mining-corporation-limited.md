@@ -1,0 +1,132 @@
+# WILUNA MINING CORPORATION LIMITED (ASX: WMC)
+
+Source: multiple databases for history; litigationwatch.win for monitoring
+
+## 6 November 2026 – AIM MINING CORPORATION LIMITED ACN 006 640 553 v WILUNA MINING CORPORATION LIMITED ACN 119 887 606
+
+- Court: Federal Court of Australia
+- Case number: WAD149/2026
+- Matter: Corporations
+
+## 2 November 2026 – AIM MINING CORPORATION LIMITED ACN 006 640 553 v WILUNA MINING CORPORATION LIMITED ACN 119 887 606
+
+- Court: Federal Court of Australia
+- Case number: WAD149/2026
+- Matter: Corporations
+
+## 4 September 2026 – AUSTRALIAN SECURITIES & INVESTMENTS COMMISSION v WILUNA MINING CORPORATION LIMITED ACN 119 887 606 (SUBJECT TO DEED OF COMPANY ARRANGEMENT) & ORS
+
+- Court: Federal Court of Australia
+- Case number: WAD108/2025
+- Matter: Corporations
+
+## 26 June 2026 – AUSTRALIAN SECURITIES & INVESTMENTS COMMISSION v WILUNA MINING CORPORATION LIMITED ACN 119 887 606 (SUBJECT TO DEED OF COMPANY ARRANGEMENT) & ORS
+
+- Court: Federal Court of Australia
+- Case number: WAD108/2025
+- Matter: Corporations
+
+## 14 May 2026 – AIM MINING CORPORATION LIMITED ACN 006 640 553 v WILUNA MINING CORPORATION LIMITED ACN 119 887 606
+
+- Court: Federal Court of Australia
+- Case number: WAD149/2026
+- Matter: Corporations
+
+## 11 May 2026 – AIM MINING CORPORATION LIMITED ACN 006 640 553 v WILUNA MINING CORPORATION LIMITED ACN 119 887 606
+
+- Court: Federal Court of Australia
+- Case number: WAD149/2026
+- Parties: AIM MINING CORPORATION LIMITED ACN 006 640 553; WILUNA MINING CORPORATION LIMITED ACN 119 887 606
+- Matter: Corporations
+
+## 14 April 2026 – AUSTRALIAN SECURITIES & INVESTMENTS COMMISSION v WILUNA MINING CORPORATION LIMITED ACN 119 887 606 (SUBJECT TO DEED OF COMPANY ARRANGEMENT) & ORS
+
+- Court: Federal Court of Australia
+- Case number: WAD108/2025
+- Matter: Corporations
+
+## 18 March 2026 – AUSTRALIAN SECURITIES & INVESTMENTS COMMISSION v WILUNA MINING CORPORATION LIMITED ACN 119 887 606 (SUBJECT TO DEED OF COMPANY ARRANGEMENT) & ORS
+
+- Court: Federal Court of Australia
+- Case number: WAD108/2025
+- Matter: Corporations
+
+## 3 March 2026 – AUSTRALIAN SECURITIES & INVESTMENTS COMMISSION v WILUNA MINING CORPORATION LIMITED ACN 119 887 606 (SUBJECT TO DEED OF COMPANY ARRANGEMENT) & ORS
+
+- Court: Federal Court of Australia
+- Case number: WAD108/2025
+- Matter: Corporations
+
+## 5 February 2026 – AUSTRALIAN SECURITIES & INVESTMENTS COMMISSION v WILUNA MINING CORPORATION LIMITED ACN 119 887 606 (SUBJECT TO DEED OF COMPANY ARRANGEMENT) & ORS
+
+- Court: Federal Court of Australia
+- Case number: WAD108/2025
+- Matter: Assisted Dispute Resolution
+
+## 6 January 2026 – Wiluna Mining Corporation Limited – Panel Declines to Conduct Proceedings
+
+- Court: Takeovers Panel
+- Case number: TP26/001
+- Parties: Wiluna Mining Corporation Limited
+
+## 18 December 2025 – Wiluna Mining Corporation Limited (Subject to Deed of Company Arrangement) – Panel Receives Application
+
+- Court: Takeovers Panel
+- Case number: TP25/101
+- Parties: Wiluna Mining Corporation Limited (Subject to Deed of Company Arrangement)
+
+## 11 November 2025 – AUSTRALIAN SECURITIES & INVESTMENTS COMMISSION v WILUNA MINING CORPORATION LIMITED ACN 119 887 606 (SUBJECT TO DEED OF COMPANY ARRANGEMENT) & ORS
+
+- Court: Federal Court of Australia
+- Case number: WAD108/2025
+- Matter: Corporations
+
+## 17 September 2025 – AUSTRALIAN SECURITIES & INVESTMENTS COMMISSION v WILUNA MINING CORPORATION LIMITED ACN 119 887 606 (SUBJECT TO DEED OF COMPANY ARRANGEMENT) & ORS
+
+- Court: Federal Court of Australia
+- Case number: WAD108/2025
+- Matter: Corporations
+
+## 11 August 2025 – AUSTRALIAN SECURITIES & INVESTMENTS COMMISSION v WILUNA MINING CORPORATION LIMITED ACN 119 887 606 (SUBJECT TO DEED OF COMPANY ARRANGEMENT) & ORS
+
+- Court: Federal Court of Australia
+- Case number: WAD108/2025
+- Matter: Corporations
+
+## 4 June 2025 – AUSTRALIAN SECURITIES & INVESTMENTS COMMISSION v WILUNA MINING CORPORATION LIMITED ACN 119 887 606 (SUBJECT TO DEED OF COMPANY ARRANGEMENT) & ORS
+
+- Court: Federal Court of Australia
+- Case number: WAD108/2025
+- Matter: Corporations
+
+## 14 April 2025 – AUSTRALIAN SECURITIES & INVESTMENTS COMMISSION v WILUNA MINING CORPORATION LIMITED ACN 119 887 606 (SUBJECT TO DEED OF COMPANY ARRANGEMENT) & ORS
+
+- Court: Federal Court of Australia
+- Case number: WAD108/2025
+- Parties: AUSTRALIAN SECURITIES & INVESTMENTS COMMISSION; WILUNA MINING CORPORATION LIMITED ACN 119 887 606 (SUBJECT TO DEED OF COMPANY ARRANGEMENT) & ORS
+- Matter: Corporations
+
+## 18 November 2020 – CONRAD VINCE FRANCEK v WILUNA OPERATIONS PTY LTD ACN 166 954 525
+
+- Court: Federal Court of Australia
+- Case number: PEG178/2020
+- Matter: Fair Work
+
+## 16 November 2020 – CONRAD VINCE FRANCEK v WILUNA OPERATIONS PTY LTD ACN 166 954 525
+
+- Court: Federal Court of Australia
+- Case number: PEG178/2020
+- Matter: Assisted Dispute Resolution
+
+## 27 July 2020 – CONRAD VINCE FRANCEK v WILUNA OPERATIONS PTY LTD ACN 166 954 525
+
+- Court: Federal Court of Australia
+- Case number: PEG178/2020
+- Matter: Fair Work
+
+## 19 June 2020 – CONRAD VINCE FRANCEK v WILUNA OPERATIONS PTY LTD ACN 166 954 525
+
+- Court: Federal Circuit and Family Court of Australia
+- Case number: PEG178/2020
+- Parties: CONRAD VINCE FRANCEK; WILUNA OPERATIONS PTY LTD ACN 166 954 525
+- Matter: Fair Work

@@ -1,0 +1,133 @@
+# HEARTLAND GROUP HOLDINGS LIMITED (ASX: HGH)
+
+Source: multiple databases for history; litigationwatch.win for monitoring
+
+## 3 November 2026 – STOCKCO AGRICAPITAL PTY LTD v BAILEY JAY TAYLOR
+
+- Court: Federal Court of Australia
+- Case number: NSD1175/2026
+- Matter: Bankruptcy
+
+## 24 September 2026 – STOCKCO AGRICAPITAL PTY LTD v TROY MATHEW FISHER
+
+- Court: Federal Court of Australia
+- Case number: MLG2522/2026
+- Matter: Bankruptcy
+
+## 19 May 2026 – STOCKCO AGRICAPITAL PTY LIMITED ACN 604 825 747 v SHANE NELSON HOOPER & ANOR
+
+- Court: Federal Court of Australia
+- Case number: SYG4143/2025
+- Matter: Bankruptcy
+
+## 24 March 2026 – STOCKCO AGRICAPITAL PTY LIMITED ACN 604 825 747 v SHANE NELSON HOOPER & ANOR
+
+- Court: Federal Court of Australia
+- Case number: SYG4143/2025
+- Matter: Bankruptcy
+
+## 10 February 2026 – STOCKCO AGRICAPITAL PTY LIMITED ACN 604 825 747 v SHANE NELSON HOOPER & ANOR
+
+- Court: Federal Court of Australia
+- Case number: SYG4143/2025
+- Matter: Bankruptcy
+
+## 21 January 2026 – STOCKCO AGRICAPITAL PTY LIMITED ACN 604 825 747 v CRYSTALEA FARMS PTY LIMITED ACN 627 181 373
+
+- Court: Federal Court of Australia
+- Case number: NSD2076/2025
+- Matter: Corporations
+
+## 21 January 2026 – STOCKCO AGRICAPITAL PTY LIMITED ACN 604 825 747 v FLINDERS EDGE RURAL PTY LIMITED ACN 627 181 935
+
+- Court: Federal Court of Australia
+- Case number: NSD2075/2025
+- Matter: Corporations
+
+## 3 December 2025 – STOCKCO AGRICAPITAL PTY LIMITED ACN 604 825 747 v CRYSTALEA FARMS PTY LIMITED ACN 627 181 373
+
+- Court: Federal Court of Australia
+- Case number: NSD2076/2025
+- Matter: Corporations
+
+## 3 December 2025 – STOCKCO AGRICAPITAL PTY LIMITED ACN 604 825 747 v FLINDERS EDGE RURAL PTY LIMITED ACN 627 181 935
+
+- Court: Federal Court of Australia
+- Case number: NSD2075/2025
+- Matter: Corporations
+
+## 10 November 2025 – STOCKCO AGRICAPITAL PTY LIMITED ACN 604 825 747 v SHANE NELSON HOOPER & ANOR
+
+- Court: Federal Circuit and Family Court of Australia
+- Case number: SYG4143/2025
+- Parties: STOCKCO AGRICAPITAL PTY LIMITED ACN 604 825 747; SHANE NELSON HOOPER & ANOR
+- Matter: Bankruptcy
+
+## 10 November 2025 – STOCKCO AGRICAPITAL PTY LIMITED ACN 604 825 747 v CRYSTALEA FARMS PTY LIMITED ACN 627 181 373
+
+- Court: Federal Court of Australia
+- Case number: NSD2076/2025
+- Parties: STOCKCO AGRICAPITAL PTY LIMITED ACN 604 825 747; CRYSTALEA FARMS PTY LIMITED ACN 627 181 373
+- Matter: Corporations
+
+## 10 November 2025 – STOCKCO AGRICAPITAL PTY LIMITED ACN 604 825 747 v FLINDERS EDGE RURAL PTY LIMITED ACN 627 181 935
+
+- Court: Federal Court of Australia
+- Case number: NSD2075/2025
+- Parties: STOCKCO AGRICAPITAL PTY LIMITED ACN 604 825 747; FLINDERS EDGE RURAL PTY LIMITED ACN 627 181 935
+- Matter: Corporations
+
+## 28 March 2024 – STOCKCO AGRICAPITAL PTY LIMITED (ACN 604 825 747) v SCOTT DANIEL WEBB & ANOR
+
+- Court: Federal Court of Australia
+- Case number: SAD114/2023
+- Matter: Bankruptcy
+
+## 20 March 2024 – STOCKCO AGRICAPITAL PTY LIMITED (ACN 604 825 747) v SCOTT DANIEL WEBB & ANOR
+
+- Court: Federal Court of Australia
+- Case number: SAD114/2023
+- Matter: Bankruptcy
+
+## 21 February 2024 – STOCKCO AGRICAPITAL PTY LIMITED (ACN 604 825 747) v SCOTT DANIEL WEBB & ANOR
+
+- Court: Federal Court of Australia
+- Case number: SAD114/2023
+- Matter: Bankruptcy
+
+## 22 November 2023 – STOCKCO AGRICAPITAL PTY LIMITED (ACN 604 825 747) v SCOTT DANIEL WEBB & ANOR
+
+- Court: Federal Court of Australia
+- Case number: SAD114/2023
+- Matter: Bankruptcy
+
+## 21 November 2023 – STOCKCO AGRICAPITAL PTY LIMITED (ACN 604 825 747) v SCOTT DANIEL WEBB & ANOR
+
+- Court: Federal Court of Australia
+- Case number: SAD114/2023
+- Matter: Bankruptcy
+
+## 10 October 2023 – STOCKCO AGRICAPITAL PTY LIMITED (ACN 604 825 747) v SCOTT DANIEL WEBB & ANOR
+
+- Court: Federal Court of Australia
+- Case number: SAD114/2023
+- Matter: Bankruptcy
+
+## 11 August 2022 – STOCKCO AGRICAPITAL PTY LTD (ACN 604 825 747) v TUCKI HILLS PTY LTD (ACN 124 971 231) AS TRUSTEE FOR THE CHRISDBEL FAMILY TRUST, MAKIM FAMILY TRUST, REAVILL FAMILY TRUST AND TOMCAT FAMILY TRUST
+
+- Court: Federal Court of Australia
+- Case number: NSD578/2022
+- Matter: Miscellaneous
+
+## 10 August 2022 – STOCKCO AGRICAPITAL PTY LTD (ACN 604 825 747) v TUCKI HILLS PTY LTD (ACN 124 971 231) AS TRUSTEE FOR THE CHRISDBEL FAMILY TRUST, MAKIM FAMILY TRUST, REAVILL FAMILY TRUST AND TOMCAT FAMILY TRUST
+
+- Court: Federal Court of Australia
+- Case number: NSD578/2022
+- Matter: Miscellaneous
+
+## 1 August 2022 – STOCKCO AGRICAPITAL PTY LTD (ACN 604 825 747) v TUCKI HILLS PTY LTD (ACN 124 971 231) AS TRUSTEE FOR THE CHRISDBEL FAMILY TRUST, MAKIM FAMILY TRUST, REAVILL FAMILY TRUST AND TOMCAT FAMILY TRUST
+
+- Court: Federal Court of Australia
+- Case number: NSD578/2022
+- Parties: STOCKCO AGRICAPITAL PTY LTD (ACN 604 825 747); TUCKI HILLS PTY LTD (ACN 124 971 231) AS TRUSTEE FOR THE CHRISDBEL FAMILY TRUST, MAKIM FAMILY TRUST, REAVILL FAMILY TRUST AND TOMCAT FAMILY TRUST
+- Matter: Miscellaneous

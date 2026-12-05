@@ -1,0 +1,617 @@
+# THE STAR ENTERTAINMENT GROUP LIMITED (ASX: SGR)
+
+Source: multiple databases for history; litigationwatch.win for monitoring
+
+## 8 December 2026 – Brown v The Star Entertainment Group Limited
+
+- Court: Fair Work Commission
+- Case number: C2026/13812
+- Parties: Brown; The Star Entertainment Group Limited
+
+## 25 November 2026 – Appeal: THE STAR ENTERTAINMENT GROUP LIMITED v Kabir Antoniak
+
+- Court: NSW Court of Appeal
+- Case number: 2026/00340436
+- Matter: Civil
+
+## 24 September 2026 – THE STAR ENTERTAINMENT GROUP LIMITED & ORS v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: VID547/2025
+- Matter: Taxation
+
+## 24 September 2026 – THE STAR ENTERTAINMENT GROUP LTD v DEPUTY COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD919/2021
+- Matter: Taxation
+
+## 24 September 2026 – THE STAR ENTERTAINMENT GROUP LIMITED (ACN 149 629 023) v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: NSD1462/2023
+- Matter: Taxation
+
+## 11 August 2026 – DA Lynch Pty Limited (ACN 626 v. The Star Entertainment Group Ltd
+
+- Court: Supreme Court of Victoria — Trial Division
+- Case number: S ECI 2022 01039
+- Parties: DA Lynch Pty Limited (ACN 626; The Star Entertainment Group Ltd
+
+## 11 August 2026 – DA Lynch Pty Limited (ACN 626 635 514) v. The Star Entertainment Group Ltd (ACN 149 629 023)
+
+- Court: Supreme Court
+- Case number: S ECI 2022 01039
+- Parties: DA Lynch Pty Limited (ACN 626 635 514); The Star Entertainment Group Ltd (ACN 149 629 023)
+- Matter: civil
+
+## 8 July 2026 – THE STAR ENTERTAINMENT GROUP LIMITED & ORS v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: VID547/2025
+- Matter: Taxation
+
+## 8 July 2026 – THE STAR ENTERTAINMENT GROUP LTD v DEPUTY COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD919/2021
+- Matter: Taxation
+
+## 8 July 2026 – THE STAR ENTERTAINMENT GROUP LIMITED (ACN 149 629 023) v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: NSD1462/2023
+- Matter: Taxation
+
+## 24 June 2026 – THE STAR ENTERTAINMENT GROUP LIMITED & ORS v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: VID547/2025
+- Matter: Taxation
+
+## 24 June 2026 – THE STAR ENTERTAINMENT GROUP LTD v DEPUTY COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD919/2021
+- Matter: Taxation
+
+## 24 June 2026 – THE STAR ENTERTAINMENT GROUP LIMITED (ACN 149 629 023) v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: NSD1462/2023
+- Matter: Taxation
+
+## 11 June 2026 – THE STAR ENTERTAINMENT GROUP LIMITED & ORS v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: VID547/2025
+- Matter: Taxation
+
+## 11 June 2026 – THE STAR ENTERTAINMENT GROUP LTD v DEPUTY COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD919/2021
+- Matter: Taxation
+
+## 11 June 2026 – THE STAR ENTERTAINMENT GROUP LIMITED (ACN 149 629 023) v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: NSD1462/2023
+- Matter: Taxation
+
+## 27 May 2026 – THE STAR ENTERTAINMENT GROUP LIMITED & ORS v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: VID547/2025
+- Matter: Taxation
+
+## 27 May 2026 – THE STAR ENTERTAINMENT GROUP LTD v DEPUTY COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD919/2021
+- Matter: Taxation
+
+## 27 May 2026 – THE STAR ENTERTAINMENT GROUP LIMITED (ACN 149 629 023) v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: NSD1462/2023
+- Matter: Taxation
+
+## 14 May 2026 – THE STAR ENTERTAINMENT GROUP LIMITED & ORS v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: VID547/2025
+- Matter: Taxation
+
+## 14 May 2026 – THE STAR ENTERTAINMENT GROUP LTD v DEPUTY COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD919/2021
+- Matter: Taxation
+
+## 14 May 2026 – THE STAR ENTERTAINMENT GROUP LIMITED (ACN 149 629 023) v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: NSD1462/2023
+- Matter: Taxation
+
+## 27 February 2026 – THE STAR ENTERTAINMENT GROUP LIMITED & ORS v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: VID547/2025
+- Matter: Taxation
+
+## 27 February 2026 – THE STAR ENTERTAINMENT GROUP LTD v DEPUTY COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD919/2021
+- Matter: Taxation
+
+## 27 February 2026 – THE STAR ENTERTAINMENT GROUP LIMITED (ACN 149 629 023) v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: NSD1462/2023
+- Matter: Taxation
+
+## 8 December 2025 – THE STAR ENTERTAINMENT GROUP LIMITED & ORS v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: VID547/2025
+- Matter: Taxation
+
+## 8 December 2025 – THE STAR ENTERTAINMENT GROUP LTD v DEPUTY COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD919/2021
+- Matter: Taxation
+
+## 8 December 2025 – THE STAR ENTERTAINMENT GROUP LIMITED (ACN 149 629 023) v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: NSD1462/2023
+- Matter: Taxation
+
+## 27 November 2025 – THE STAR ENTERTAINMENT GROUP LTD v DEPUTY COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD919/2021
+- Matter: Taxation
+
+## 15 October 2025 – THE STAR ENTERTAINMENT GROUP LIMITED & ORS v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: VID547/2025
+- Matter: Taxation
+
+## 15 October 2025 – THE STAR ENTERTAINMENT GROUP LTD v DEPUTY COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD919/2021
+- Matter: Taxation
+
+## 24 September 2025 – THE STAR ENTERTAINMENT GROUP LTD v DEPUTY COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD919/2021
+- Matter: Taxation
+
+## 25 August 2025 – THE STAR ENTERTAINMENT GROUP LIMITED (ACN 149 629 023) v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: NSD1462/2023
+- Matter: Taxation
+
+## 1 July 2025 – THE STAR ENTERTAINMENT GROUP LIMITED & ORS v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: VID547/2025
+- Matter: Taxation
+
+## 23 June 2025 – THE STAR ENTERTAINMENT GROUP LTD v DEPUTY COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD919/2021
+- Matter: Taxation
+
+## 23 June 2025 – THE STAR ENTERTAINMENT GROUP LIMITED (ACN 149 629 023) v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: NSD1462/2023
+- Matter: Taxation
+
+## 20 May 2025 – THE STAR ENTERTAINMENT GROUP LTD v DEPUTY COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD919/2021
+- Matter: Taxation
+
+## 20 May 2025 – THE STAR ENTERTAINMENT GROUP LIMITED (ACN 149 629 023) v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: NSD1462/2023
+- Matter: Taxation
+
+## 2 May 2025 – THE STAR ENTERTAINMENT GROUP LIMITED & ORS v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: VID547/2025
+- Parties: THE STAR ENTERTAINMENT GROUP LIMITED & ORS; COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+- Matter: Taxation
+
+## 29 April 2025 – THE STAR ENTERTAINMENT GROUP LIMITED (ACN 149 629 023) v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: NSD1462/2023
+- Matter: Taxation
+
+## 28 February 2025 – THE STAR ENTERTAINMENT GROUP LTD v DEPUTY COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD919/2021
+- Matter: Taxation
+
+## 28 February 2025 – THE STAR ENTERTAINMENT GROUP LIMITED (ACN 149 629 023) v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: NSD1462/2023
+- Matter: Taxation
+
+## 4 February 2025 – THE STAR ENTERTAINMENT GROUP LTD v DEPUTY COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD919/2021
+- Matter: Taxation
+
+## 7 January 2025 – PLATINUM CAPITAL PARTNERS, INC v THE STAR ENTERTAINMENT INTERNATIONAL NO 2 PTY LTD (ACN 114 560 084)
+
+- Court: Federal Court of Australia
+- Case number: QUD217/2024
+- Matter: Admiralty and Maritime Matters
+
+## 13 December 2024 – THE STAR ENTERTAINMENT GROUP LIMITED (ACN 149 629 023) v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: NSD1462/2023
+- Matter: Taxation
+
+## 26 September 2024 – THE STAR ENTERTAINMENT GROUP LIMITED (ACN 149 629 023) v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: NSD1462/2023
+- Matter: Taxation
+
+## 26 August 2024 – THE STAR ENTERTAINMENT GROUP LIMITED (ACN 149 629 023) v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: NSD1462/2023
+- Matter: Taxation
+
+## 17 June 2024 – PLATINUM CAPITAL PARTNERS, INC v THE STAR ENTERTAINMENT INTERNATIONAL NO 2 PTY LTD (ACN 114 560 084)
+
+- Court: Federal Court of Australia
+- Case number: QUD217/2024
+- Matter: Admiralty and Maritime Matters
+
+## 26 April 2024 – PLATINUM CAPITAL PARTNERS, INC v THE STAR ENTERTAINMENT INTERNATIONAL NO 2 PTY LTD (ACN 114 560 084)
+
+- Court: Federal Court of Australia
+- Case number: QUD217/2024
+- Parties: PLATINUM CAPITAL PARTNERS, INC; THE STAR ENTERTAINMENT INTERNATIONAL NO 2 PTY LTD (ACN 114 560 084)
+- Matter: Admiralty And Maritime Matters
+
+## 22 March 2024 – THE STAR ENTERTAINMENT GROUP LIMITED (ACN 149 629 023) v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: NSD1462/2023
+- Matter: Taxation
+
+## 18 March 2024 – THE STAR ENTERTAINMENT GROUP LIMITED (ACN 149 629 023) v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: NSD1462/2023
+- Matter: Taxation
+
+## 2 February 2024 – THE STAR ENTERTAINMENT GROUP LTD v DEPUTY COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD919/2021
+- Matter: Taxation
+
+## 15 January 2024 – THE STAR ENTERTAINMENT GROUP LIMITED (ACN 149 629 023) v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: NSD1462/2023
+- Matter: Taxation
+
+## 5 December 2023 – THE STAR ENTERTAINMENT GROUP LIMITED (ACN 149 629 023) v COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+
+- Court: Federal Court of Australia
+- Case number: NSD1462/2023
+- Parties: THE STAR ENTERTAINMENT GROUP LIMITED (ACN 149 629 023); COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA
+- Matter: Taxation
+
+## 12 October 2023 – THE STAR ENTERTAINMENT GROUP LTD v DEPUTY COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD919/2021
+- Matter: Taxation
+
+## 9 October 2023 – THE STAR ENTERTAINMENT GROUP LTD v DEPUTY COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD919/2021
+- Matter: Taxation
+
+## 28 August 2023 – THE STAR ENTERTAINMENT GROUP LTD v DEPUTY COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD919/2021
+- Matter: Taxation
+
+## 23 May 2023 – THE STAR ENTERTAINMENT GROUP LTD v DEPUTY COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD919/2021
+- Matter: Taxation
+
+## 28 February 2023 – THE STAR ENTERTAINMENT GROUP LIMITED ACN 149 629 023 & ANOR v STAR MANAGEMENT (AUST) PTY LTD ACN 658 804 034 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD162/2023
+- Matter: Intellectual Property
+
+## 24 February 2023 – THE STAR ENTERTAINMENT GROUP LIMITED ACN 149 629 023 & ANOR v STAR MANAGEMENT (AUST) PTY LTD ACN 658 804 034 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD162/2023
+- Parties: THE STAR ENTERTAINMENT GROUP LIMITED ACN 149 629 023 & ANOR; STAR MANAGEMENT (AUST) PTY LTD ACN 658 804 034 & ORS
+- Matter: Intellectual Property
+
+## 6 February 2023 – THE STAR ENTERTAINMENT GROUP LTD v DEPUTY COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD919/2021
+- Matter: Taxation
+
+## 5 October 2022 – THE STAR ENTERTAINMENT GROUP LTD v DEPUTY COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD919/2021
+- Matter: Taxation
+
+## 14 April 2022 – THE STAR ENTERTAINMENT GROUP LTD v DEPUTY COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD919/2021
+- Matter: Taxation
+
+## 21 February 2022 – THE STAR ENTERTAINMENT GROUP LTD ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD879/2021
+- Matter: Appeals and Related
+
+## 19 January 2022 – THE STAR ENTERTAINMENT GROUP LIMITED ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD928/2020
+- Matter: Consumer Protection
+
+## 10 December 2021 – THE STAR ENTERTAINMENT GROUP LTD v DEPUTY COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD919/2021
+- Matter: Taxation
+
+## 12 November 2021 – THE STAR ENTERTAINMENT GROUP LTD ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD879/2021
+- Matter: Appeals and Related
+
+## 11 November 2021 – THE STAR ENTERTAINMENT GROUP LTD ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD879/2021
+- Matter: Appeals and Related
+
+## 10 November 2021 – THE STAR ENTERTAINMENT GROUP LTD ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD879/2021
+- Matter: Appeals and Related
+
+## 9 November 2021 – THE STAR ENTERTAINMENT GROUP LTD ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD879/2021
+- Matter: Appeals and Related
+
+## 8 November 2021 – THE STAR ENTERTAINMENT GROUP LTD ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD879/2021
+- Matter: Appeals and Related
+
+## 12 October 2021 – THE STAR ENTERTAINMENT GROUP LTD ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD879/2021
+- Matter: Appeals and Related
+
+## 8 October 2021 – THE STAR ENTERTAINMENT GROUP LTD v DEPUTY COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD919/2021
+- Matter: Taxation
+
+## 8 October 2021 – THE STAR ENTERTAINMENT GROUP LTD ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD879/2021
+- Matter: Appeals and Related
+
+## 23 September 2021 – THE STAR ENTERTAINMENT GROUP LTD v DEPUTY COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD919/2021
+- Matter: Taxation
+
+## 9 September 2021 – THE STAR ENTERTAINMENT GROUP LIMITED ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD928/2020
+- Matter: Consumer Protection
+
+## 6 September 2021 – THE STAR ENTERTAINMENT GROUP LTD v DEPUTY COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA & ANOR
+
+- Court: Federal Court of Australia
+- Case number: NSD919/2021
+- Parties: THE STAR ENTERTAINMENT GROUP LTD; DEPUTY COMMISSIONER OF TAXATION OF THE COMMONWEALTH OF AUSTRALIA & ANOR
+- Matter: Taxation
+
+## 30 August 2021 – THE STAR ENTERTAINMENT GROUP LTD ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD879/2021
+- Parties: THE STAR ENTERTAINMENT GROUP LTD ABN 85 149 629 023 & ORS; CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+- Matter: Appeals And Related
+
+## 5 August 2021 – THE STAR ENTERTAINMENT GROUP LIMITED ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD928/2020
+- Matter: Consumer Protection
+
+## 29 April 2021 – THE STAR ENTERTAINMENT GROUP LIMITED ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD928/2020
+- Matter: Consumer Protection
+
+## 28 April 2021 – THE STAR ENTERTAINMENT GROUP LIMITED ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD928/2020
+- Matter: Consumer Protection
+
+## 26 April 2021 – THE STAR ENTERTAINMENT GROUP LIMITED ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD928/2020
+- Matter: Consumer Protection
+
+## 23 April 2021 – THE STAR ENTERTAINMENT GROUP LIMITED ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD928/2020
+- Matter: Consumer Protection
+
+## 19 April 2021 – THE STAR ENTERTAINMENT GROUP LIMITED ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD928/2020
+- Matter: Consumer Protection
+
+## 14 April 2021 – THE STAR ENTERTAINMENT GROUP LIMITED ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD928/2020
+- Matter: Consumer Protection
+
+## 8 April 2021 – THE STAR ENTERTAINMENT GROUP LIMITED ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD928/2020
+- Matter: Consumer Protection
+
+## 7 April 2021 – THE STAR ENTERTAINMENT GROUP LIMITED ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD928/2020
+- Matter: Consumer Protection
+
+## 31 March 2021 – THE STAR ENTERTAINMENT GROUP LIMITED ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD928/2020
+- Matter: Consumer Protection
+
+## 19 March 2021 – THE STAR ENTERTAINMENT GROUP LIMITED ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD928/2020
+- Matter: Consumer Protection
+
+## 9 March 2021 – THE STAR ENTERTAINMENT GROUP LIMITED ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD928/2020
+- Matter: Consumer Protection
+
+## 22 February 2021 – THE STAR ENTERTAINMENT GROUP LIMITED ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD928/2020
+- Matter: Consumer Protection
+
+## 21 December 2020 – THE STAR ENTERTAINMENT GROUP LIMITED ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD928/2020
+- Matter: Consumer Protection
+
+## 18 November 2020 – THE STAR ENTERTAINMENT GROUP LIMITED ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD928/2020
+- Matter: Consumer Protection
+
+## 28 September 2020 – THE STAR ENTERTAINMENT GROUP LIMITED ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD928/2020
+- Matter: Consumer Protection
+
+## 25 September 2020 – THE STAR ENTERTAINMENT GROUP LIMITED ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD928/2020
+- Matter: Consumer Protection
+
+## 8 September 2020 – THE STAR ENTERTAINMENT GROUP LIMITED ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD928/2020
+- Matter: Consumer Protection
+
+## 21 August 2020 – THE STAR ENTERTAINMENT GROUP LIMITED ABN 85 149 629 023 & ORS v CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+
+- Court: Federal Court of Australia
+- Case number: NSD928/2020
+- Parties: THE STAR ENTERTAINMENT GROUP LIMITED ABN 85 149 629 023 & ORS; CHUBB INSURANCE AUSTRALIA LTD ABN 23 001 642 020 & ORS
+- Matter: Consumer Protection
+
+## 14 December 2017 – GPO TRADEMARKS PTY LTD ACN 135 320 339 v THE STAR ENTERTAINMENT GROUP LIMITED ACN 149 629 023
+
+- Court: Federal Court of Australia
+- Case number: NSD1270/2017
+- Matter: Intellectual Property
+
+## 1 December 2017 – GPO TRADEMARKS PTY LTD ACN 135 320 339 v THE STAR ENTERTAINMENT GROUP LIMITED ACN 149 629 023
+
+- Court: Federal Court of Australia
+- Case number: NSD1270/2017
+- Matter: Intellectual Property
+
+## 23 October 2017 – GPO TRADEMARKS PTY LTD ACN 135 320 339 v THE STAR ENTERTAINMENT GROUP LIMITED ACN 149 629 023
+
+- Court: Federal Court of Australia
+- Case number: NSD1270/2017
+- Matter: Intellectual Property
+
+## 30 August 2017 – GPO TRADEMARKS PTY LTD ACN 135 320 339 v THE STAR ENTERTAINMENT GROUP LIMITED ACN 149 629 023
+
+- Court: Federal Court of Australia
+- Case number: NSD1270/2017
+- Matter: Intellectual Property
